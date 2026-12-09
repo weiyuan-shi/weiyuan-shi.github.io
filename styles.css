@@ -317,11 +317,11 @@ h1 span {
 }
 
 .bio-paragraph {
-  margin-top: 18px;
-  max-width: 660px;
-  font-size: 16.8px;
-  line-height: 1.74;
-  color: var(--muted);
+  margin-top: 24px;
+  max-width: 620px;
+  font-size: 17.5px;
+  line-height: 1.68;
+  color: var(--ink-soft);
 }
 
 .action-bar {
@@ -671,6 +671,10 @@ h1 span {
   color: var(--subtle);
   margin-top: 2px;
 }
+.entry-place .place-org,
+.entry-place .place-role {
+  display: block;
+}
 
 .entry-body h4 {
   font-family: var(--serif);
@@ -889,8 +893,12 @@ h1 span {
     align-items: center;
     gap: 8px 12px;
   }
-  .entry-place br {
-    display: none;
+  .entry-place .place-org,
+  .entry-place .place-role {
+    display: inline;
+  }
+  .entry-place .place-role::before {
+    content: " · ";
   }
   .footer-inner {
     flex-direction: column;
