@@ -907,6 +907,24 @@ h1 span {
   }
 }
 
+@media (max-width: 480px) {
+  .header-inner {
+    gap: 14px;
+  }
+  .wordmark-text {
+    display: none;
+  }
+  .site-nav {
+    gap: 15px;
+  }
+  h1 {
+    font-size: min(2.65rem, 10.6vw);
+  }
+  .affiliation {
+    font-size: min(18px, 4.4vw);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
